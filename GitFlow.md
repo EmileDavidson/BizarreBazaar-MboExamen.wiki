@@ -38,25 +38,24 @@ De feature branch. Als je iets willen toevoegen ook iets maken maak je altijd ee
 Wanneer er een error of bugg is in develop die snel gefixed moet worden kan dit gedaan worden in een hotfix branch. Een hotfix is simpel gezegt een branch die gebruikt wordt om snelle kleine fixes te maken.
 
 ## Branch naming
+when naming the branch the name is always seperated by a dash if needed 
 
-Branch format:
-ID is alleen nodig als er een trello ticket voor is.
-
-{type}{#id}/BranchUitleg
+{type}/branch-name
 
 Type
 
-feature	Feature
+feature:    Feature
 	Dit wordt gebruikt wanneer je een nieuwe feature toevoegt.
-assets	Assets
+assets:    Assets
 	Dit is niet voor code of iets bedoeld. Alleen als je een asset upload.
-hotfix	Hotfix
-	Als er een fout is die snel opgelost moet worden maar je een hotfix aan.
-
+hotfix:    Hotfix
+	Als er een fout is die snel opgelost moet worden maak je een hotfix aan.
+Prototype:    Prototype
+        Als je meerdere opties wilt testen maar niet weet welke er gebruikt gaat worden. 
+ 
 #### Examples:
-feature#12/FlyingDemonEnemy
-
-hotfix/LevelLoadingError
+feature#12/flying-demon-enemy
+hotfix/level-loading-editor
 
 ## Creating a new branch
 In github desktop selecteer je het project, en zorg dat je op de Develop branch zit
